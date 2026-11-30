@@ -32,9 +32,9 @@ elements:
     order: 1
     tags:
       "Requirement Category": ""
-      "revised": "2025-07-04"
+      "revised": "2026-11-30"
     note: |
-      The platform shall encourage use of standardized license framework for all published datasets.
+      The platform shall require detailed terms and conditions for every published dataset, expressed with a harmonised licence framework (e.g. Creative Commons).
       
       Source: KPI 7.2 Terms and conditions for data reuse from data providers
     links:
