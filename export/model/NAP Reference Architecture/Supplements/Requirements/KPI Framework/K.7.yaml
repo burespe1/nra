@@ -71,7 +71,7 @@ elements:
     note: |
       The platform shall provide self-declaration forms/templates without any additional involvement in process.
       
-      Source KPI 7.5 Compliance assessment support by NAP
+      Source: KPI 7.5 Compliance assessment support by NAP
     links:
       - "Association «fulfilled by» → Support (ticket) Module"  # {F0FD3356-22D8-436A-85A2-D469010AAE01} → {02101F2C-788B-49ea-8C0D-AD3B498E1E53}
   - name: "K.7.6.1 Association of published datasets with Delegated Regulations"

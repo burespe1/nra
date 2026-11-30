@@ -90,7 +90,7 @@ elements:
     note: |
       The data set/metadata information shall be accessible in average with less then 10 operations (e.g., key presses, mouse wheel movements, mouse/screen clicks).
       
-      KPI 1.5 Web performance – simplicity / usability
+      Source: KPI 1.5 Web performance – simplicity / usability
     links:
       - "Association «fulfilled by» → Content Consumer Metadata Access"  # {72265119-993D-43f3-8008-125AC8913760} → {ECF5445C-50A8-4ca3-8C86-50DB480DBD8C}
   - name: "K.1.7.1 Consistency and Navigability"
@@ -226,7 +226,7 @@ elements:
       "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
-      Consumers shall have to publicly available datasets. Consumers need to register to get access to specific metadata only for non-publicly available datasets.
+      Consumers shall have access to the metadata of publicly available datasets without registration. Consumers need to register to get access to specific metadata only for non-publicly available datasets.
       
       Source: KPI 1.13 Metadata output and access restrictions
     links:
@@ -341,8 +341,7 @@ elements:
       "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
-      The platform shall provide an API in a data platform NAP type:
-      Value+1 (for each of the following options): Which Application Programming Interfaces for automated data exchange are used for your NAP? You can select more options:
+      A Data Platform NAP shall provide at least one Application Programming Interface for automated data exchange:
       a. API for upload (data producers)
       b. API for download (data consumers)
       
@@ -383,7 +382,9 @@ elements:
       The platform shall provide change/modification metadata about the data records in one of the following ways:
       
       a. NAP provides metadata about frequency of data changes
-      b. NAP provides metadata about typical dates/times
+      b. NAP provides metadata about typical dates/times of data changes
+      
+      Source: KPI 1.21 Metadata about data modification
     links:
       - "Association «fulfilled by» → F3.6.3 Manage Content Providers Metadata"  # {FBB91586-A034-4460-A871-38C78EBF3E64} → {E8D1212C-A787-4da1-A4EB-B4E1896ABD19}
       - "Association «fulfilled by» → F3.6.4 Manage Metadata Retrieval"  # {4B2F34D8-ABB3-4aa7-8C2F-F8120B145331} → {2F2393E9-9A59-4344-A2C0-207945E7F438}

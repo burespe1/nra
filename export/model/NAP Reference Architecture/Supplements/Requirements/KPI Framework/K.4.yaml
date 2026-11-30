@@ -18,7 +18,7 @@ elements:
     note: |
       The platform operator shall have assigned responsibility for maintenance and update procedures
       
-      Source KPI 4.1 IT Services
+      Source: KPI 4.1 IT Services
     links:
       - "Association «fulfilled by» → IT-operation contract (NO to NIT)"  # {9700B0E7-262B-4dca-958F-BA4D41088107} → {A4F1EAAE-9BC4-407b-BD46-63A87F19C315}
   - name: "K.4.2.1 Link checking frequency"
@@ -67,7 +67,7 @@ elements:
       "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
-      The platform shall provide shall check the structural quality and integrity of the data provided or made available by content provider.
+      The platform shall check the structural quality and integrity of the data provided or made available by content providers.
       
       Source: KPI 4.5 Data (content) maintenance
     links:

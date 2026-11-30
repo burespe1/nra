@@ -61,7 +61,7 @@ elements:
       "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
-      The platform shall provide of machine-readable metadata as Linked Data compliant to mobilityDCAT-AP
+      The platform shall provide machine-readable metadata as Linked Data compliant with mobilityDCAT-AP.
       
       Source: KPI 3.3 Provision of machine – readable metadata
     links:
