@@ -50,9 +50,9 @@ elements:
     order: 2
     tags:
       "Requirement Category": ""
-      "revised": "2025-07-04"
+      "revised": "2026-11-30"
     note: |
-      The load time shall be lower than 1 sec on average, max. 2 sec.
+      The homepage load time shall not exceed 2 seconds (average of the measurements described in KPI 1.3).
       
       Source: KPI 1.3 Web performance - homepage load time
     links:
