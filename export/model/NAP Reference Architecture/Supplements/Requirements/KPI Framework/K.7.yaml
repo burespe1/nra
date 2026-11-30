@@ -84,10 +84,10 @@ elements:
     order: 4
     tags:
       "Requirement Category": ""
-      "revised": "2025-07-04"
+      "revised": "2026-11-30"
     note: |
-      The platform shall associate dataset with Delegated Regulations using the vocabulary of the mobiltyDCAT-AP.
+      The platform shall associate each published dataset with the Delegated Regulations that require its provision, using the mobilityDCAT-AP property “applicable legislation” (dcatap:applicableLegislation) with the ELI of the regulation as value (e.g. http://data.europa.eu/eli/reg_del/2022/670/oj).
       
-      Source KPI 7.6 Association of published datasets with Delegated Regulations.
+      Source: KPI 7.6 Association of published datasets with Delegated Regulations
     links:
       - "Association «fulfilled by» → Metadata Management Module"  # {D4329767-DF4B-404c-9AB2-E54ED09F5D6E} → {4C1A7740-ADB9-4654-9703-57AC92DD6D54}
