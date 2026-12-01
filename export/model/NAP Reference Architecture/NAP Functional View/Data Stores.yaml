@@ -37,7 +37,7 @@ elements:
       "revised": "2025-07-04"
       "transaction numbers over time": "10"
     note: |
-      This Data Store shall be used within the Manage Traffic Functional Area. It shall contain information objects that provide traffic and travel data.
+      This Data Store shall be used within the National Access Point. It shall contain information objects that provide traffic and travel data.
       
       Each information object in the Store shall contain the following data objects:
       
@@ -85,7 +85,7 @@ elements:
       "status": "copy"
       "transaction numbers over time": "10"
     note: |
-      This Data Store shall be used within the Manage Traffic Functional Area. It shall contain information objects that provide metadata about traffic, travel data and any other relevant information. The required and optional elements of metadata have been harmonised and can be found in a metadata catalogue: https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html.
+      This Data Store shall be used within the National Access Point. It shall contain information objects that provide metadata about traffic, travel data and any other relevant information. The required and optional elements of metadata have been harmonised and can be found in a metadata catalogue: https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html.
       
       Metadata is structured in the data store to:
        (1) describe data provider, where each data provider may list multiple of
@@ -132,7 +132,7 @@ elements:
       "status": "copy"
       "transaction numbers over time": "10"
     note: |
-      This Data Store shall be used within the Manage Traffic Functional Area. It shall contain information objects that provide details of NAP Users, i.e. NAP Content Providers and NAP Content Consumers (for Data Platform NAP type) . The Data Store contains private information used by NAP Users to access the NAP, to provide agreement on terms and conditions. Public metadata about traffic and travel information and other related information are stored in NAP Metadata store (D3.15).
+      This Data Store shall be used within the National Access Point. It shall contain information objects that provide details of NAP Users, i.e. NAP Content Providers and NAP Content Consumers (for Data Platform NAP type) . The Data Store contains private information used by NAP Users to access the NAP, to provide agreement on terms and conditions. Public metadata about traffic and travel information and other related information are stored in NAP Metadata store (D3.15).
       
       For Content Providers the data store contains following data objects:
        (1) organization with name (1.1), postal address (1.2), website (1.3), agreement on licence terms (1.4), unique identifier assigned to organization (1.5), name and contact details of a responsible person to act as a contact (1.6).

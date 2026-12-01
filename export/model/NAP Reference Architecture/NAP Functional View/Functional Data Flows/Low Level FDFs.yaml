@@ -384,7 +384,7 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It contains outputs to the NAP Content Consumer that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the response to a previous request to retrieve data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure” i.e. invalid authorisation credentials. Also based on the successful request it contains data objects representing traffic or travel data from the NAP Data store related to that request and last update timestamp and quality information.
+      It contains outputs to the NAP Content Consumer that have been created from data objects provided by the functions of the National Access Point that are the response to a previous request to retrieve data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure” i.e. invalid authorisation credentials. Also based on the successful request it contains data objects representing traffic or travel data from the NAP Data store related to that request and last update timestamp and quality information.
     links:
       - "Association «IN» → NAP Content Consumer"  # {1496CED3-DCE0-44cb-9168-A2641D2CEF59} → {6713B765-606E-4208-8FE8-99B0D50851A5}
       - "Association «served by» → Data to Content Consumer"  # {56030D42-24AB-46e7-8C41-BC12D416E65A} → {B82B3A07-B464-4905-B517-04B74942E5AA}
@@ -399,7 +399,7 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It contains outputs to the NAP Content Consumer that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the response (“acceptance” or “rejection”) to a previous registration request from a NAP Content Consumer. In case of a successful registration, it includes credentials for the Content Consumer to prove its authorisation to access NAP functionality that needs authorisation. Also based on the successful request it contains data of the registered NAP Content Consumer.
+      It contains outputs to the NAP Content Consumer that have been created from data objects provided by the functions of the National Access Point that are the response (“acceptance” or “rejection”) to a previous registration request from a NAP Content Consumer. In case of a successful registration, it includes credentials for the Content Consumer to prove its authorisation to access NAP functionality that needs authorisation. Also based on the successful request it contains data of the registered NAP Content Consumer.
     links:
       - "Association «OUT» → NAP Content Consumer"  # {12860BC6-16D5-47d1-916B-F65BD14A1F87} → {6713B765-606E-4208-8FE8-99B0D50851A5}
       - "Association «served by» → Content Consumer Authorization and Registration"  # {8F0A7E40-5266-4251-B5FC-D9A49D148EFC} → {96C4145B-D427-423c-8272-54CE77DBDE7F}
@@ -415,7 +415,7 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It contains outputs to the NAP Content Provider that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the response to a previous request for newly provided or updated traffic or travel data to be loaded into the store of NAP Data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure”. In case of invalid authorisation credentials, the Content Provider should be invited to (newly) register through the Manage NAP User Registrations and Provide Authorisation Service function.
+      It contains outputs to the NAP Content Provider that have been created from data objects provided by the functions of the National Access Point that are the response to a previous request for newly provided or updated traffic or travel data to be loaded into the store of NAP Data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure”. In case of invalid authorisation credentials, the Content Provider should be invited to (newly) register through the Manage NAP User Registrations and Provide Authorisation Service function.
     links:
       - "Association «OUT» → NAP Content Provider"  # {5105E966-3DC1-4b90-AC90-8ABF1A941760} → {7F7723C2-1334-495d-8C3F-1CA486951DD2}
       - "Association «served by» → Data from Content Provider"  # {814580ED-E682-4bdd-8EF3-3F30270C181D} → {1F6F7D4C-BAFE-43db-AF7B-C8043CC6E31F}
@@ -430,7 +430,7 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It contains outputs to the Data Provision System that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the response to a previous request to upload data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure” i.e. invalid authorisation credentials.
+      It contains outputs to the Data Provision System that have been created from data objects provided by the functions of the National Access Point that are the response to a previous request to upload data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure” i.e. invalid authorisation credentials.
     links:
       - "Association «OUT» → Data Provision System"  # {1D5E6915-FC60-436e-966B-708735760743} → {13412496-2C40-428c-B961-F0F374D991C8}
       - "Association «served by» → Data from Data Provision System"  # {5D36E3C3-FACF-477e-B3CD-02FDE0975E1F} → {1DE55835-B3EB-461f-BAF4-61B9F635EDBD}
@@ -445,7 +445,7 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It contains outputs to the Data Requesting System that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the response to a previous request to retrieve data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure” i.e. invalid authorisation credentials. Also based on the successful request it contains data objects representing traffic or travel data from the NAP Data store related to that request.
+      It contains outputs to the Data Requesting System that have been created from data objects provided by the functions of the National Access Point that are the response to a previous request to retrieve data. The response can be either “successful” or “failed”, which must be accompanied by a reason for the “failure” i.e. invalid authorisation credentials. Also based on the successful request it contains data objects representing traffic or travel data from the NAP Data store related to that request.
     links:
       - "Association «OUT» → Data Requesting System"  # {7EEB89BC-C3F0-4394-A9D3-CC99B872A25D} → {6CBF0F02-2909-4086-A608-C5EA1E42A9F6}
       - "Association «served by» → Data to Data Requesting System"  # {793837CC-18F2-4105-ABD1-4538AFABBE3A} → {F785EA75-B3BD-4be6-9374-06DC89A98B73}
@@ -460,7 +460,7 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It contains outputs to the Metadata Requesting System that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are items of NAP Metadata which have been retrieved from the store of NAP Metadata following a previous request. Data are formatted as DCAT-AP records compliant with mobilityDCAT-AP.
+      It contains outputs to the Metadata Requesting System that have been created from data objects provided by the functions of the National Access Point that are items of NAP Metadata which have been retrieved from the store of NAP Metadata following a previous request. Data are formatted as DCAT-AP records compliant with mobilityDCAT-AP.
     links:
       - "Association «OUT» → Metadata Requesting System"  # {4876839A-093A-48fc-B3C6-1302C3B35C21} → {DEB4AC48-7332-4f57-99D5-79169FCA6F1F}
       - "Association «served by» → Metadata to Requesting System"  # {BC3CEA16-31AB-4656-B9B2-64C033FCA84F} → {5681386B-AB60-4a6c-B51B-4BD4F745FDD5}
@@ -494,7 +494,7 @@ elements:
       "revised": "2025-07-04"
       "status": "copy"
     note: |
-      It consists of inputs from the NAP Content Consumer containing data objects that provide a request for support describing an issue the NAP User have and to which the NAP Operator shall respond. The data objects are used by functionality in the Manage Traffic Functional Area.
+      It consists of inputs from the NAP Content Consumer containing data objects that provide a request for support describing an issue the NAP User have and to which the NAP Operator shall respond. The data objects are used by Function F3.6.5 Provide NAP User Support.
     links:
       - "Aggregation «Componentof» → fnap-mt_inputs"  # {59554B2E-D2A1-4646-9D63-63E774105B42} → {90829C59-D7DB-4ff9-8AB7-F4BBCEA7422B}
       - "Association «IN» → F3.6 Operate National Access Point"  # {5707AA49-29EA-41f2-9D67-6F4BA67DF751} → {7ADE914E-925B-4d69-8E2A-6E26A0C42EEE}
@@ -551,7 +551,7 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It consists of inputs from the NAP Content Provider containing data objects that provide a request for support describing an issue the NAP User have and to which the NAP Operator shall respond. The data objects are used by functionality in the Manage Traffic Functional Area.
+      It consists of inputs from the NAP Content Provider containing data objects that provide a request for support describing an issue the NAP User have and to which the NAP Operator shall respond. The data objects are used by Function F3.6.5 Provide NAP User Support.
     links:
       - "Aggregation «Componentof» → fnap-mt_inputs"  # {964D72F5-233F-40a9-9854-9FCFC9AC755E} → {90829C59-D7DB-4ff9-8AB7-F4BBCEA7422B}
       - "Association «IN» → F3.6 Operate National Access Point"  # {5223F8C5-CD44-4a8a-B547-A57B3EA07B65} → {7ADE914E-925B-4d69-8E2A-6E26A0C42EEE}
@@ -725,7 +725,7 @@ elements:
       "revised": "2025-07-04"
       "status": "copy"
     note: |
-      It contains outputs to the NAP Content Consumer that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are items of NAP metadata which have been retrieved from the store of NAP metadata following a previous search request.
+      It contains outputs to the NAP Content Consumer that have been created from data objects provided by the functions of the National Access Point that are items of NAP metadata which have been retrieved from the store of NAP metadata following a previous search request.
     links:
       - "Aggregation «Componentof» → tnap-mt_outputs"  # {52E2AD93-8E9F-4ee0-AA16-3F7E0A563C02} → {B767384A-BAB2-4802-A07C-DA9BA8B1132A}
       - "Association «OUT» → NAP Content Consumer"  # {F08CDB85-EFD4-48ff-ACBC-8DBFE9A541E7} → {6713B765-606E-4208-8FE8-99B0D50851A5}
@@ -743,7 +743,7 @@ elements:
       "revised": "2025-07-04"
       "status": "copy"
     note: |
-      It contains outputs to the NAP Content Consumer that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the responses to previous requests for support, i.e. information about handling and resolving the issue.
+      It contains outputs to the NAP Content Consumer that have been created from data objects provided by the functions of the National Access Point that are the responses to previous requests for support, i.e. information about handling and resolving the issue.
     links:
       - "Aggregation «Componentof» → tnap-mt_outputs"  # {24F7CD44-EA81-4ce4-A6E4-295B2861D826} → {B767384A-BAB2-4802-A07C-DA9BA8B1132A}
       - "Association «OUT» → NAP Content Consumer"  # {0B44BB14-200C-4769-9992-03DE2FC00941} → {6713B765-606E-4208-8FE8-99B0D50851A5}
@@ -760,7 +760,7 @@ elements:
       "revised": "2025-07-04"
       "status": "copy"
     note: |
-      It contains outputs to the NAP Content Provider that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the response (“acceptance” or “rejection”) to a previous registration request from a NAP Content Provider. In case of a successful registration, it includes credentials for the Content Provider to prove its authorisation to access NAP functionality that needs authorisation. Also based on the successful request it contains data of the registered NAP Content Provider
+      It contains outputs to the NAP Content Provider that have been created from data objects provided by the functions of the National Access Point that are the response (“acceptance” or “rejection”) to a previous registration request from a NAP Content Provider. In case of a successful registration, it includes credentials for the Content Provider to prove its authorisation to access NAP functionality that needs authorisation. Also based on the successful request it contains data of the registered NAP Content Provider
     links:
       - "Aggregation «Componentof» → tnap-mt_outputs"  # {15A2DBA4-80CC-437e-AAF6-73F5C362C544} → {B767384A-BAB2-4802-A07C-DA9BA8B1132A}
       - "Association «OUT» → NAP Content Provider"  # {1E95D748-07D6-4063-942E-AD02E69CBDF7} → {7F7723C2-1334-495d-8C3F-1CA486951DD2}
@@ -797,7 +797,7 @@ elements:
       "revised": "2025-07-04"
       "status": "copy"
     note: |
-      It contains outputs to the NAP Content Provider that have been created from data objects provided by functionality in the Manage Traffic Functional Area that are the responses to previous requests for support. i.e. information about handling and resolving the issue.
+      It contains outputs to the NAP Content Provider that have been created from data objects provided by the functions of the National Access Point that are the responses to previous requests for support. i.e. information about handling and resolving the issue.
     links:
       - "Aggregation «Componentof» → tnap-mt_outputs"  # {21BECF7C-D136-4717-AE69-F0EC34CEC220} → {B767384A-BAB2-4802-A07C-DA9BA8B1132A}
       - "Association «OUT» → NAP Content Provider"  # {AE0E7ADE-F518-4bda-9934-148CD084C534} → {7F7723C2-1334-495d-8C3F-1CA486951DD2}
