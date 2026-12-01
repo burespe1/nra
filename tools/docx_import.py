@@ -32,7 +32,10 @@ def _runs(p):
         if m.group(1):
             kind = {'moveFrom': 'del', 'moveTo': 'ins'}.get(m.group(1), m.group(1))
             a = re.search(r'w:author="([^"]*)"', m.group(2)); d = re.search(r'w:date="([^"]*)"', m.group(2))
-            for r in re.findall(r'<w:r[ >].*?</w:r>', m.group(3), re.S):
+            body = m.group(3)
+            if m.group(1) in ('ins', 'moveTo'):                         # inserted, then deleted by someone else: no text
+                body = re.sub(r'<w:(del|moveFrom)\b[^>]*>.*?</w:\1>', '', body, flags=re.S)
+            for r in re.findall(r'<w:r[ >].*?</w:r>', body, re.S):
                 out.append((kind, r, a.group(1) if a else '', d.group(1)[:10] if d else ''))
         else:
             out.append(('', m.group(0), '', ''))
