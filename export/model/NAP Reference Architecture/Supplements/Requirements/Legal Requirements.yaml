@@ -14,7 +14,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Member States shall ensure that public sector bodies take the necessary measures to make their websites and mobile applications more accessible by making them perceivable, operable, understandable and robust.
@@ -31,7 +30,6 @@ elements:
     version: "1.0"
     order: 1
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall comply with conformance level AA of the “Web Content Accessibility Guidelines Web - WCAG 2.1” or with the applicable European standard EN 301 549 V2.1.2 (2018-08).
@@ -49,7 +47,6 @@ elements:
     version: "1.0"
     order: 2
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The NAP shall fully disclose all received information/evidence to the CA/NB assisting in the assessment process.
@@ -66,7 +63,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
       "since": "2.2.0"
     note: |
@@ -85,7 +81,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
       "since": "2.2.0"
     note: |
@@ -104,7 +99,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Content provider shall provide up-to-date and accurate data with a desired level of quality, in the prescribed format.
@@ -123,7 +117,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
       "since": "2.2.0"
     note: |
@@ -141,7 +134,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
       "since": "2.2.0"
     note: |
@@ -161,7 +153,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
       "since": "2.2.0"
     note: |
@@ -179,7 +170,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Where the NAP is a public-facing service of a public authority, the platform shall meet the quality requirements of the Single Digital Gateway Regulation: the information is accurate, up to date, clearly structured and available in the national language and in at least one other official language of the Union. In line with the once-only principle, transport datasets published on the NAP shall not be published again on other national portals; those portals reference or harvest the NAP metadata.
@@ -197,7 +187,6 @@ elements:
     version: "1.0"
     order: 4
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall enable Content Consumer to report to the content provider (CP) any inaccuracies related to the data without delay.
@@ -215,7 +204,6 @@ elements:
     version: "1.0"
     order: 5
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide functionalities to enable ITS directive relevant data provider to publish relevant information about data/services (e.g., Metadata) and information on the data quality at the NAP.
@@ -233,7 +221,6 @@ elements:
     version: "1.0"
     order: 6
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       NAPs shall provide appropriate discovery services to NAP users / Content Consumers (CC).
@@ -251,7 +238,6 @@ elements:
     version: "1.0"
     order: 7
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       NAPs shall allow the CA/NB to access stored information about the CPs at the NAP and cooperate with CA/NB on the ITS directive implementation.
@@ -271,7 +257,6 @@ elements:
     version: "1.0"
     order: 8
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall enable the access to AFIR-data via exposing CPO's APIs.
@@ -288,7 +273,6 @@ elements:
     version: "1.0"
     order: 9
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       If the platform aggregates AFIR-data, it may provide those data to a common European access point by means of an API.
@@ -305,7 +289,6 @@ elements:
     version: "1.0"
     order: 10
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       Platforms shall be compliant with any GDPR rules for any personal information used on the platform.
@@ -326,7 +309,6 @@ elements:
     version: "1.0"
     order: 11
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       If the Member State defines the NAP as critical infrastructure according to NIS II, the platform has to fulfill the requirements according to NIS II regulation.

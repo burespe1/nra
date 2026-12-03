@@ -13,7 +13,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform operator shall have assigned responsibility for maintenance and update procedures
@@ -30,7 +29,6 @@ elements:
     version: "1.0"
     order: 1
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall check if the links provided within a metadata record exist at least when the metadata record is generated or updated.
@@ -47,7 +45,6 @@ elements:
     version: "1.0"
     order: 2
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall have at least annual procedure to keep metadata maintained and updated by a content provider.
@@ -64,7 +61,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall check the structural quality and integrity of the data provided or made available by content providers.

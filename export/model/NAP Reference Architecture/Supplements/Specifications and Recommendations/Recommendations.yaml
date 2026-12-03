@@ -42,7 +42,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Type: Recommendation
@@ -61,7 +60,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Type: Recommendation
@@ -80,7 +78,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Type: Recommendation
@@ -99,7 +96,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Type: Recommendation
@@ -118,7 +114,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       Type: Recommendation

@@ -13,7 +13,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide support information in local language and English and shall provide at least one of following support functionalities:
@@ -37,7 +36,6 @@ elements:
     version: "1.0"
     order: 1
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall track the use of the data available at the NAP either based on the user feedback or by using a tool.
@@ -54,7 +52,6 @@ elements:
     version: "1.0"
     order: 2
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall be promoted at least on 3 of the following communication channels within the last calendar year:
@@ -75,7 +72,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide contact details of all data providers.
@@ -93,7 +89,6 @@ elements:
     version: "1.0"
     order: 4
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall provide Mass notifications to registered providers in at least one of the following ways:
@@ -115,7 +110,6 @@ elements:
     version: "1.0"
     order: 5
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall provide mass notifications of the data consumers about at least legal (T&C) updates
@@ -132,7 +126,6 @@ elements:
     version: "1.0"
     order: 6
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall monitor and evaluate the success and impact of the NAP, by using at least one of following options:

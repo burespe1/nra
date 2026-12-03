@@ -13,7 +13,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The NAP shall be online available and with automated availability check at least every hour using some external service, such as the example mentioned in the note
@@ -31,7 +30,6 @@ elements:
     version: "1.0"
     order: 1
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall be compatible with the last versions of at least 4 web browsers (Mozilla Firefox, Google Chrome, Microsoft Edge and Apple Safari)
@@ -49,7 +47,6 @@ elements:
     version: "1.0"
     order: 2
     tags:
-      "Requirement Category": ""
       "revised": "2026-11-30"
     note: |
       The homepage load time shall not exceed 2 seconds (average of the measurements described in KPI 1.3).
@@ -67,7 +64,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall support responsive web design for different screen sizes on desktops/laptops
@@ -85,7 +81,6 @@ elements:
     version: "1.0"
     order: 4
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The data set/metadata information shall be accessible in average with less then 10 operations (e.g., key presses, mouse wheel movements, mouse/screen clicks).
@@ -102,7 +97,6 @@ elements:
     version: "1.0"
     order: 5
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall follow at least 3 of the below defined usability rules:
@@ -132,7 +126,6 @@ elements:
     version: "1.0"
     order: 6
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall support the national language and English on platform-level and names of the datasets.
@@ -150,7 +143,6 @@ elements:
     version: "1.0"
     order: 7
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall use up-to-date security certificates in the entirety of the NAP platform’s elements.
@@ -168,7 +160,6 @@ elements:
     version: "1.0"
     order: 8
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall support the self-authentication of data providers (e.g., via e-mail) and at least one of the following authentication methods:
@@ -187,7 +178,6 @@ elements:
     version: "1.0"
     order: 9
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall be compliant with GDPR.
@@ -205,7 +195,6 @@ elements:
     version: "1.0"
     order: 10
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide an interface for content providers to provide data and/or metadata into the platform via user interface.
@@ -223,7 +212,6 @@ elements:
     version: "1.0"
     order: 11
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       Consumers shall have access to the metadata of publicly available datasets without registration. Consumers need to register to get access to specific metadata only for non-publicly available datasets.
@@ -241,7 +229,6 @@ elements:
     version: "1.0"
     order: 12
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall support security and/or authentication mechanisms for data uploading (e.g., to ensure the trust in the data or restrict the access to the NAP)
@@ -267,7 +254,6 @@ elements:
     version: "1.0"
     order: 13
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall support security and/or authentication mechanisms for data downloading (e.g., to ensure the trust in the data or restrict the access to the NAP)
@@ -293,7 +279,6 @@ elements:
     version: "1.0"
     order: 14
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       At least one change/modification information about the data shall be provided:
@@ -315,7 +300,6 @@ elements:
     version: "1.0"
     order: 15
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The data platform shall provide (un)compressed data per clients' request in one of the following ways:
@@ -338,7 +322,6 @@ elements:
     version: "1.0"
     order: 16
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       A Data Platform NAP shall provide at least one Application Programming Interface for automated data exchange:
@@ -358,7 +341,6 @@ elements:
     version: "1.0"
     order: 17
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The load time for (meta)data shall not be higher than 2 sec.
@@ -376,7 +358,6 @@ elements:
     version: "1.0"
     order: 18
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide change/modification metadata about the data records in one of the following ways:

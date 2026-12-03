@@ -13,7 +13,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall have a provision for high-level description of datasets including metadata element for indicating the used data standard/model.
@@ -30,7 +29,6 @@ elements:
     version: "1.0"
     order: 1
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall have a provision for adding or linking of XML schemas and samples of data being made accessible.
@@ -47,7 +45,6 @@ elements:
     version: "1.0"
     order: 2
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide a classification of datasets based at least on formal terminology/keywords (vocabulary of the mobility-DCAT-AP) or coordinated metadata catalogues.
@@ -64,7 +61,6 @@ elements:
     version: "1.0"
     order: 3
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide a metadata field where the data provider can describe the quality of the dataset.
@@ -81,7 +77,6 @@ elements:
     version: "1.0"
     order: 4
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide a reference to applicable quality frameworks (e.g. EU-EIP and or NAPCORE) to support the data provider in quality assessment of the dataset.
@@ -98,7 +93,6 @@ elements:
     version: "1.0"
     order: 5
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall support at least one of following data visualization:
@@ -120,7 +114,6 @@ elements:
     version: "1.0"
     order: 6
     tags:
-      "Requirement Category": ""
       "revised": "2026-10-20"
     note: |
       The platform shall support at least one of the following metadata visualization:
