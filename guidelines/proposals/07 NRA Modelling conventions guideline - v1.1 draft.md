@@ -6,12 +6,12 @@
 
 **Status:** approved on 20 October 2026 (version 1.0); draft 1.1 of 3 December 2026
 
-|         |                               |                                                                                                                                                                                                                                                                                                                    |
-| ------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Version | Author                        | Note                                                                                                                                                                                                                                                                                                               |
-| 0.1     | Claude (draft for Petr Bureš) | First proposal, based on the fixes made in the 2.1.0 and 2.2.0 releases.                                                                                                                                                                                                                                           |
-| 1.0     | Petr Bureš                    | Approved on 20 October 2026; kept as a separate guideline, not merged into Guideline 06.                                                                                                                                                                                                                           |
-| 1.1     | Petr Bureš, Claude            | Draft: connectors aligned with the FRAME Meta Model 5.3 (IN/OUT labels under review); map of the guidelines and traceability metamodel; naming of Requirements with S and R; connectors of the Physical and Communication View; checks of the introductory sentences (Guideline 05 v1.1); heading styles repaired. |
+|         |                               |                                                                                                                                                                                                                                                                                                                                                        |
+| ------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Version | Author                        | Note                                                                                                                                                                                                                                                                                                                                                   |
+| 0.1     | Claude (draft for Petr Bureš) | First proposal, based on the fixes made in the 2.1.0 and 2.2.0 releases.                                                                                                                                                                                                                                                                               |
+| 1.0     | Petr Bureš                    | Approved on 20 October 2026; kept as a separate guideline, not merged into Guideline 06.                                                                                                                                                                                                                                                               |
+| 1.1     | Petr Bureš, Claude            | Draft: connectors aligned with the FRAME Meta Model 5.3 (data flows: producer «OUT» flow, flow «IN» consumer, as before); map of the guidelines and traceability metamodel; naming of Requirements with S and R; connectors of the Physical and Communication View; checks of the introductory sentences (Guideline 05 v1.1); heading styles repaired. |
 
 # 1 Scope
 
@@ -61,9 +61,9 @@ Keywords are written in title case, matching the FRAME stereotype names (harmoni
 
 # 5 Connectors
 
-Direction and stereotype follow the FRAME Meta Model 5.3 (source → target); the labels IN and OUT of data flows are under review:
+Direction and stereotype follow the FRAME Meta Model 5.3 (source → target), except the labels of data flows; the existing model is converted in version 2.3.0:
 
-  - **Function → data flow**: Information flow labelled OUT; **data flow → function**: labelled IN. The label always matches the arrow.
+  - **Producer (function, terminator, data store) → data flow**: Association «OUT»; **data flow →** consumer: Association «IN». The label always matches the arrow. The FRAME Meta Model 5.3 (pull request \#95) uses the opposite labels; the NRA keeps this convention.
 
   - **Low level function → high level function, low level data flow → high level data flow**: Aggregation «component of» (part → whole).
 
