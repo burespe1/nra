@@ -4,12 +4,12 @@
 
 **Audience:** NRA maintenance team.
 
-| Version | Author                    | Note                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1.0     | Petr Bureš                | Revised, simplified structure of the Interface, added requirements, Information object and Specification connection.                                                                                                                                                                                                                                                                                                       |
-|         | Darko Illic               |                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| 1.1     | Petr Bureš, Claude        | After the 2.2.0 model update: Keywords, documentation template, link types. Approved on 20 October 2026.                                                                                                                                                                                                                                                                                                                   |
-| 1.2     | Claude (draft for review) | Proposal after the interface review (A10): security of the physical data flow by confidentiality, integrity and availability with the ARC-IT security classes 1–5, authentication and encryption; maximum delay split into response time and transfer time; concurrency factor per functional data flow; data categories; sizes compressed / uncompressed and table layout; examples and rules taken over from revision 2. |
+| Version | Author                    | Note                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| ------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.0     | Petr Bureš                | Revised, simplified structure of the Interface, added requirements, Information object and Specification connection.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+|         | Darko Illic               |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| 1.1     | Petr Bureš, Claude        | After the 2.2.0 model update: Keywords, documentation template, link types. Approved on 20 October 2026.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| 1.2     | Claude (draft for review) | Proposal after the interface review (A10): security of the physical data flow by confidentiality, integrity and availability with the ARC-IT security classes 1–5, authentication and encryption; maximum delay split into response time and transfer time; concurrency factor per functional data flow; data categories; sizes compressed / uncompressed and table layout; examples and rules taken over from revision 2. Security completed from ARC-IT (3 December 2026): FIPS 199 levels, rationale per property, rating hints, controls and protocols. |
 
 # Scope
 
@@ -163,17 +163,17 @@ This is critical parameter that multiplies previous values by a factor.
 
   - 
   - 
-Security is assessed once for the physical data flow of the Interface, not for each functional data flow. The approach follows ARC-IT, the US National ITS Reference Architecture, which rates confidentiality, integrity and availability of information flows according to FIPS 199.
+Security is assessed once for the physical data flow of the Interface, not for each functional data flow. The approach follows ARC-IT, the US National ITS Reference Architecture, which rates confidentiality, integrity and availability of information flows according to FIPS 199. Low, Moderate and High mean a limited, serious, or severe or catastrophic adverse effect on the operation of the NAP, its assets or individuals. ARC-IT gives its security classes to physical objects (devices) and derives them from their flows; the NRA gives the class to the Interface, where the security of the connection is specified.
 
   - **Confidentiality** High: disclosure poses a substantial risk to the operation of the NAP or to safety. Moderate: personal data, credentials, commercially sensitive or non-public data. Low: data intended for publication.
 
-  - **Integrity** High: falsified data directly affect safety or mobility, or are distributed from the NAP to all consumers. Moderate: an error misleads the user but can be detected. Low: the data are not used directly for decisions.
+  - **Integrity** High: falsified data directly affect safety or mobility, or are distributed from the NAP to all consumers. Moderate: an error misleads the user but can be detected. Low: the data are not used directly for decisions, are aggregated, or can be confirmed from another source. Integrity is usually Moderate; consider both false and missing data.
 
-  - **Availability** High: an outage endangers safety (not expected for a NAP). Moderate: consumers rely on the flow continuously. Low: the data are not needed for immediate decisions.
+  - **Availability** High: an outage endangers safety (not expected for a NAP). Moderate: consumers rely on the flow continuously. Low: the data are not needed for immediate decisions. Availability is judged against having no NAP service at all.
 
 Each property of the physical data flow takes the highest level found in its functional data flows.
 
-The Interface is assigned the lowest ARC-IT security class (confidentiality / integrity / availability) that meets all three levels and exceeds them in no more than two properties:
+The Interface is assigned the lowest ARC-IT security class (confidentiality / integrity / availability) that matches or exceeds all three levels and exceeds them in no more than two properties (ARC-IT device classes):
 
   - Class 1: Low / Moderate / Moderate
 
@@ -185,13 +185,13 @@ The Interface is assigned the lowest ARC-IT security class (confidentiality / in
 
   - Class 5: High / High / High
 
-Two flags complete the assessment. **Authentication** – required when the flow needs the identification of the user or system (account, API key). **Encryption** – required when confidentiality is Moderate or higher or credentials are transmitted, otherwise recommended.
+Two flags complete the assessment. **Authentication** – required when the flow needs the identification of the user or system (account, API key). **Encryption** – required when confidentiality is Moderate or higher or credentials are transmitted, otherwise recommended. They correspond to the security characteristics Authenticable and Encrypt of ARC-IT information flows.
 
-  - Result: confidentiality, integrity and availability levels, security class, authentication and encryption, with a one-sentence rationale.
+  - Result: confidentiality, integrity and availability levels, security class, authentication and encryption, with a rationale (ARC-IT: basis) for each property rated Moderate or High.
 
-  - Example: Machine Data Access – Low / High / Moderate, security class 3; authentication required; encryption required; dynamic data (SRTI, RTTI) affect safety and mobility and consumers rely on the feed continuously.
+  - Example: Machine Data Access – Low / High / Moderate, security class 3; authentication required; encryption required. Rationale – integrity High: dynamic data (SRTI, RTTI) affect safety and mobility; availability Moderate: consumers rely on the feed continuously.
 
-Security measures such as multi-factor authentication for credential changes are recorded as Requirements or Recommendations, not as security levels. In the model the values are stored as tagged values of the Interface: Confidentiality, Integrity, Availability, SecurityClass, Authentication, Encryption.
+Security measures such as multi-factor authentication for credential changes are recorded as Requirements or Recommendations, not as security levels; ARC-IT lists such controls per device class from NIST SP 800-53 and ISO/IEC 15408. Security protocols (e.g. TLS, OAuth 2.0 / OpenID Connect) are linked to the Interface as Specifications. In the model the values are stored as tagged values of the Interface: Confidentiality, Integrity, Availability, SecurityClass, Authentication, Encryption.
 
 ### Combining the values
 
