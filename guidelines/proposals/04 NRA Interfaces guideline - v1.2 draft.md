@@ -1,15 +1,15 @@
 <!-- Generated from "04 NRA Interfaces guideline - v1.2 draft.docx" by tools/docx2md.sh – do not edit, edit the .docx -->
 
-**Purpose:** This guideline outlines how Interfaces are worked with, curated, classified, stored, and maintained within the NRA model in Enterprise Architect (EA). Interfaces form a traceable knowledge base and serves as sources for modelled Requirements, Information Objects and Specifications.
+**Purpose:** This guideline outlines how Interfaces are worked with, curated, classified, stored, and maintained within the NRA model in Enterprise Architect (EA). Interfaces describe the communication between the components of the NAP and its users; Requirements and Specifications on that communication are attached to them.
 
 **Audience:** NRA maintenance team.
 
-| Version | Author                    | Note                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| ------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1.0     | Petr Bureš                | Revised, simplified structure of the Interface, added requirements, Information object and Specification connection.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|         | Darko Illic               |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| 1.1     | Petr Bureš, Claude        | After the 2.2.0 model update: Keywords, documentation template, link types. Approved on 20 October 2026.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| 1.2     | Claude (draft for review) | Proposal after the interface review (A10): security of the physical data flow by confidentiality, integrity and availability with the ARC-IT security classes 1–5, authentication and encryption; maximum delay split into response time and transfer time; concurrency factor per functional data flow; data categories; sizes compressed / uncompressed and table layout; examples and rules taken over from revision 2. Security completed from ARC-IT (3 December 2026): FIPS 199 levels, rationale per property, rating hints, controls and protocols. |
+| Version | Author                    | Note                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ------- | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.0     | Petr Bureš                | Revised, simplified structure of the Interface, added requirements, Information object and Specification connection.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+|         | Darko Illic               |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| 1.1     | Petr Bureš, Claude        | After the 2.2.0 model update: Keywords, documentation template, link types. Approved on 20 October 2026.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| 1.2     | Claude (draft for review) | Proposal after the interface review (A10): security of the physical data flow by confidentiality, integrity and availability with the ARC-IT security classes 1–5, authentication and encryption; maximum delay split into response time and transfer time; concurrency factor per functional data flow; data categories; sizes compressed / uncompressed and table layout; examples and rules taken over from revision 2. Security completed from ARC-IT (3 December 2026): FIPS 199 levels, rationale per property, rating hints, controls and protocols. Decisions of 3 December 2026: informative link Interface → Specification «adheres to»; Information Objects linked to the physical data flow (Guideline 08); storage of the content in EA; format of Identification and Applicable to; diagrams of the assessment and of the links; editorial corrections. |
 
 # Scope
 
@@ -23,7 +23,7 @@ This guideline covers:
 
 In FRAME the interfaces connections to the Architecture and its content is not specified.
 
-In the NRA **the interface is a central point** of the communications view, attached to the physical data flow, connecting two components of the system (subsystems or modules). The intention of the Interface is to describe the use of the interface, classify it, analyse its connection and safety requirements, to identify (connect) relevant requirements, specifications and information objects.
+In the NRA **the interface is a central point** of the communications view, attached to the physical data flow, connecting two components of the system (subsystems or modules). The intention of the Interface is to describe the use of the interface, classify it, analyse its connection and safety requirements, to identify (connect) relevant requirements and specifications.
 
 The Interface describes the communication context. Implementation details – protocols, API design, validation or retry mechanisms – are not part of its description; where they are needed they are recorded as Requirements or Recommendations linked to the Interface.
 
@@ -41,15 +41,13 @@ Interface names follow this format:
 
 Each Interface object must include:
 
-  - **Identification** – abbreviation and long name of the interface, usually by referring to objects connected via the interface.
+  - **Identification** – abbreviation and long name of the interface, usually by referring to objects connected via the interface. Format: “\<abbreviation of the user or system\>-\<abbreviation of the module\>; \<full name\> - \<full name\>”, hyphen without spaces in the abbreviation, e.g. “CC-DMM; Content Consumer - Data Management Module”, “mdRS-mdMM; Metadata Requesting System - Metadata Management Module”.
 
-  - **Type** – Clearly classify the specification into one of the defined types (User Interface, Programming Interface or Hardware Interface)
+  - **Type** – Clearly classify the interface into one of the defined types (User interface, Programming interface or Hardware interface)
 
-<!-- end list -->
+  - **Applicable to** – the NAP types that provide the Interface: “Metadata Directory and Data Platform” or “Data Platform”; “(optional)” is added for an optional Interface.
 
   - **Description** –a paragraph or more of description of the interface + how the interface is used in the context of the ITS Service.
-
-<!-- end list -->
 
   - **Related documents** – Information about additional documents further specifying the Interface, full name of the document where in the interface specified and a hyperlink to the text.
 
@@ -59,7 +57,6 @@ Each Interface object must include:
     
       - **size of message** \[B\]: the maximum expected size of the message
     
-      - 
       - maximum response time \[s\]: the time until the other party starts to respond (first byte or acknowledgement)
     
       - maximum transfer time \[s\]: the time until the whole content is transferred and the transaction is closed; it determines the data rate
@@ -67,9 +64,18 @@ Each Interface object must include:
       - **message interval** \[s\]: how often message needs to be transmitted
     
       - concurrency factor \[-\]: how many users or systems are expected to use the functional data flow at the same time (assessed per functional data flow)
-    
-      - 
+
   - Security of the physical data flow (once per Interface, not per functional data flow): confidentiality, integrity and availability, security class, authentication and encryption – see Security.
+
+The content is stored in EA as follows:
+
+  - Notes of the Interface: Identification, Type, Applicable to, Description and Related Documents, in this order, each starting with its label.
+
+  - Linked document (RTF): the text of the communication requirements, the table (Figure 1), the line Security (physical data flow), Authentication / Encryption and the Rationale.
+
+  - Tagged values: Confidentiality, Integrity, Availability, SecurityClass, Authentication, Encryption.
+
+  - Connectors: Physical Data Flow → Interface «use»; Requirement → Interface «fulfilled by»; Interface → Technical Specification or Recommendation «adheres to» (informative).
 
 ## Interface type 
 
@@ -90,6 +96,10 @@ Each Interface object must include:
 Analysis of communication requirements constitutes analysis of each and individual **physical dataflow**. Since this could be different per functional dataflow, this analysis is **performed for each functional dataflow** of the physical dataflow. Resulting information is the maximum of each analysed functional dataflow.
 
 **NOTE**: Sometimes even the functional dataflow is too generic and needs to be broken down into parts that have different needs.
+
+![](media/04%20NRA%20Interfaces%20guideline%20-%20v1.2%20draft/gimg1.png)
+
+***Figure: Steps of the assessment of an Interface.***
 
 ## The process of Data Flow Analysis 
 
@@ -115,15 +125,11 @@ In this part we examine all identified “data items” within the functional da
 
   - Where compression is mandatory, the size of data is given as a pair compressed / uncompressed (e.g. snapshot of traffic events 3 MB / 52 MB, national road network 285 MB / 1,900 MB); traffic and network data compress well, typically 1:7 to 1:30. Sizes of requests, responses and other messages without a second value are uncompressed.
 
-### 
-
 ### Assessing response time and transfer time in a functional dataflow
 
 Two values are assessed. The response time is the time until the other party starts to respond (first byte or acknowledgement); it is what a user or a connected system waits for and is typically 0.1–1 s. The transfer time is the time until the whole content is transferred and the transaction is closed; it determines the required data rate and may be much longer for large content.
 
-In this part we assess what is the maximum acceptable delay between start and end of the transaction carrying the data item. It comprises of data transfer, reception, processing and response, there could be intermediate communication between the parties. This parameter assesses what is the typical delay that is perceived as waiting too long, e.g. what could be harmful to the connected systems, what could be bad as perceived by a human connected to interface (and waiting for the response). If the data flow is broken down to 2 ways of communication, e.g. req...
-
-\[1\]pdates it could be days
+Both values are assessed for each row of the table from the point of view of the waiting party: what a person perceives as waiting too long, or what could harm a connected system. A request and its response are assessed in separate rows.
 
 This is critical parameter that together with message size defines initial bandwidth requirements.
 
@@ -137,9 +143,9 @@ This is critical parameter that together with message size defines initial bandw
 
 ### Interval between messages
 
-**interval between messages,** what you could expect as a system e.g. a combination of an estimation of how often one would need to get this with estimation of how many users would want it at the same time.  e,g, querying metadata (guess 1 by 60 minutes? users 60? =  interval 1 minute. The number of estimated users is in the note of the interface. It is largely based on type of data being transferred, for a statis data the interval could be ½ year. For dynamic data, few seconds.
+**Interval between messages**: how often the message is sent by one party, independent of the number of users – the number of users is the concurrency factor. Examples: a person searching metadata about every 5 minutes; static data about every 3 months; snapshots of dynamic data every 30 seconds. For a response that is resolved by a person (registration, support) the interval is the expected resolution time.
 
-Specifies the frequency with which the <span class="underline">data items are generated</span>. The message generation is periodical or in expected.
+The message generation is periodical (e.g. a snapshot every 30 s) or on request.
 
 This is critical parameter that together with message size defines initial bandwidth requirements.
 
@@ -155,14 +161,12 @@ This is critical parameter that multiplies previous values by a factor.
 
   - **Result**: a number of concurrent accesses that are being served and the same time and share their latency requirements.
 
-  - **Examples**: for data type “request” in functional dataflow describing metadata search it is very hard to guess, lest say = it is for service providers, so an expected number not all of them trying to fit in the same message interval, guess 10 for metadata.
+  - **Examples**: metadata search by persons 5; harvesting by other portals 3; uploads by content providers 1.
 
   - The concurrency factor is assessed per functional data flow, because it differs by data type: static data downloads 1–2, snapshots of dynamic data polled by the registered systems of content consumers 5, uploads by content providers 1.
 
 ### Security
 
-  - 
-  - 
 Security is assessed once for the physical data flow of the Interface, not for each functional data flow. The approach follows ARC-IT, the US National ITS Reference Architecture, which rates confidentiality, integrity and availability of information flows according to FIPS 199. Low, Moderate and High mean a limited, serious, or severe or catastrophic adverse effect on the operation of the NAP, its assets or individuals. ARC-IT gives its security classes to physical objects (devices) and derives them from their flows; the NRA gives the class to the Interface, where the security of the connection is specified.
 
   - **Confidentiality** High: disclosure poses a substantial risk to the operation of the NAP or to safety. Moderate: personal data, credentials, commercially sensitive or non-public data. Low: data intended for publication.
@@ -191,7 +195,7 @@ Two flags complete the assessment. **Authentication** – required when the flow
 
   - Example: Machine Data Access – Low / High / Moderate, security class 3; authentication required; encryption required. Rationale – integrity High: dynamic data (SRTI, RTTI) affect safety and mobility; availability Moderate: consumers rely on the feed continuously.
 
-Security measures such as multi-factor authentication for credential changes are recorded as Requirements or Recommendations, not as security levels; ARC-IT lists such controls per device class from NIST SP 800-53 and ISO/IEC 15408. Security protocols (e.g. TLS, OAuth 2.0 / OpenID Connect) are linked to the Interface as Specifications. In the model the values are stored as tagged values of the Interface: Confidentiality, Integrity, Availability, SecurityClass, Authentication, Encryption.
+Security measures such as multi-factor authentication for credential changes are recorded as Requirements or Recommendations, not as security levels; ARC-IT lists such controls per device class from NIST SP 800-53 and ISO/IEC 15408. Security protocols (e.g. TLS, OAuth 2.0 / OpenID Connect) are Technical Specifications linked to the Interface with «adheres to». In the model the values are stored as tagged values of the Interface: Confidentiality, Integrity, Availability, SecurityClass, Authentication, Encryption.
 
 ### Combining the values
 
@@ -215,21 +219,16 @@ The table starts with a title row naming the physical data flow and lists for ea
 
 The Interface is specified by its description, communication requirements, physical data flow – triplet (subsystem/module – data flow – subsystem/module) and by:
 
-  - Recommendations linked to the Interface: Specifications linked directly are not mandatory, they serve as a good example
+  - Technical Specifications and Recommendations the Interface follows: linked with an informative Association «adheres to» from the Interface to the Specification; they are not mandatory and serve as good examples (see Guideline 01).
 
-  - Requirement(s) linked to the Interface: Specifications linked to the Interface via requirements yield mandatory requirements (either form the law or by decision of the NAPCORE)
+  - Requirement(s) linked to the Interface: they are mandatory when they come from the law, from a KPI minimum level or from a decision of NAPCORE (see Guideline 03, Requirement level).
 
-  - Information Object(s) linked to the Interface: if there is specific information object known (described, e.g. per legislative requirement) it can be linked to the Interface.
+  - Information Objects are not linked to the Interface: they are linked to the physical data flow that carries them (see Guideline 08).
 
   - Requirements are linked with «fulfilled by» from the Requirement to the Interface, as for all other NRA objects (see Guideline 03 and Guideline 07).
 
   - A physical data flow is linked to more than one Interface only when the communication contexts, the security or the parameters of its functional data flows differ substantially; otherwise one Interface covers it.
 
-![](media/04%20NRA%20Interfaces%20guideline%20-%20v1.2%20draft/image2.png)
+![](media/04%20NRA%20Interfaces%20guideline%20-%20v1.2%20draft/gimg2.png)
 
-# 
-
-  - 
-<!-- end list -->
-
-1.  Data are available before the situation occurs (e.g. planed roadworks, new road, etc.)
+*Figure: Traceability metamodel – the Interface between Physical Data Flow, Requirements and Specifications.*
