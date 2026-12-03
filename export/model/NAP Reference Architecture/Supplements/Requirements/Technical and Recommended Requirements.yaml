@@ -1,0 +1,7 @@
+package: "NAP Reference Architecture/Supplements/Requirements/Technical and Recommended Requirements"
+guid: "{B41D0389-478D-42C9-A298-02EF2BCBD086}"
+alias: "Technical and Recommended Requirements"
+version: "1.0"
+note: |
+  Requirements derived from Technical Specifications, Profiles and Recommendations. They are OPTIONAL unless NAPCORE has declared them binding (Guideline 03). Each requirement refers to its source and is linked to the architecture elements that fulfil it.
+elements: []
