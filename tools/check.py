@@ -79,12 +79,12 @@ def main(argv):
     for k in con:
         if k['s'] and k['t']:
             out_links[k['s']['id']].append(k); in_links[k['t']['id']].append(k)
-    rx = re.compile(r'^[LSK]\.\d+(\.\d+)+ ')
+    rx = re.compile(r'^[LSRK]\.\d+(\.\d+)+ ')     # Guideline 03: L.x.y, S.x.y, R.x.y, K.x.y.z
     for o in obj.values():
         if o['st'] != 'FRAME_Requirement' or '/Requirements/' not in o['pkg'] + '/':
             continue
         if not rx.match(o['name']):
-            E('req-name', f'requirement **{o["name"]}** does not follow the naming L.x.y / K.x.y.z')
+            E('req-name', f'requirement **{o["name"]}** does not follow the naming L.x.y / S.x.y / R.x.y / K.x.y.z')
         fulfilled = [k for k in out_links[o['id']] if k['st'] == 'fulfilled by']
         issue = [k for k in out_links[o['id']] + in_links[o['id']] if (k['t'] if k['s']['id'] == o['id'] else k['s'])['type'] == 'Issue']
         if o['pkg'].endswith('/Unresolved'):
@@ -101,13 +101,25 @@ def main(argv):
         if not yields and not noreq:
             W('spec-yield', f'specification **{o["name"]}** yields no requirement and is not linked to “Does not yield a Requirement”')
     # --- functions: RequirementLevel
+    SENT_M = 'This Function shall be capable of providing the following mandatory facilities:'
+    SENT_O = 'This Function could be capable of providing the following optional facilities:'
     for o in obj.values():
         if o['st'] == 'FRAME_Low_Level_Function':
             lv = tags[o['id']].get('RequirementLevel')
             if lv not in ('MANDATORY', 'OPTIONAL', 'MANDATORY_PLUS'):
                 W('req-level', f'function **{o["name"]}** has no valid RequirementLevel')
-            elif lv == 'MANDATORY_PLUS' and 'OPTIONAL' not in o['note']:
-                E('req-level', f'function **{o["name"]}** is MANDATORY_PLUS but its description has no “OPTIONAL:” part')
+            else:                                                   # Guideline 05: introductory sentences
+                note = o['note'] or ''
+                has_m, has_o = SENT_M in note, SENT_O in note
+                want = {'MANDATORY': (True, False), 'OPTIONAL': (False, True), 'MANDATORY_PLUS': (True, True)}[lv]
+                if has_m or has_o:
+                    if (has_m, has_o) != want:
+                        E('req-level', f'function **{o["name"]}** is {lv} but its introductory sentences do not match (mandatory: {"yes" if has_m else "no"}, optional: {"yes" if has_o else "no"})')
+                elif lv == 'MANDATORY_PLUS':
+                    if re.search(r'\bOPTIONAL\b', note):
+                        W('req-level', f'function **{o["name"]}** marks optional facilities with the old keyword OPTIONAL – use the introductory sentences')
+                    else:
+                        E('req-level', f'function **{o["name"]}** is MANDATORY_PLUS but its description has no optional facilities')
     # --- completeness of elements (typical result of new elements from a Word review)
     def links(o, st=None, direction=None, other=None):
         ks = (out_links[o['id']] if direction != 'in' else []) + (in_links[o['id']] if direction != 'out' else [])
