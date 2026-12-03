@@ -197,8 +197,6 @@ Security measures such as multi-factor authentication for credential changes are
 
 For the interface the overall values must be assessed.
 
-  - 
-  - 
   - Minimum inter-message gap = smallest (message interval / concurrency factor) of the functional data flows; for requests on demand the typical interval is used, and where the response is resolved by a person (registration, support) the gap is not relevant
 
   - Minimum data rate for link = largest (maximum size / maximum transfer time × concurrency factor) of the functional data flows, given in Mbit/s (1 MB = 10^6 bytes, 1 MB/s = 8 Mbit/s)
