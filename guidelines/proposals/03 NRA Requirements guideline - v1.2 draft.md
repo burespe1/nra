@@ -4,11 +4,11 @@
 
 **Audience:** NRA maintenance team.
 
-| Version | Author                      | Note                                                                                                                                                                                                                                                                                                                                                                  |
-| ------- | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1.0     | Petr Bureš, Benjamin Witsch | Revised, connection to Specifications, moved from other guidelines here.                                                                                                                                                                                                                                                                                              |
-| 1.1     | Petr Bureš, Claude          | After the 2.2.0 model update: single location Supplements\\Requirements, Unresolved package, naming check, RequirementLevel, multi-object fulfilment. Requirement level rule confirmed. Approved on 20 October 2026.                                                                                                                                                  |
-| 1.2     | Petr Bureš, Claude          | Draft: naming with prefixes S and R and package Technical and Recommended Requirements; level MANDATORY by NAPCORE decision; Function takes over the level of the Requirements of its Module; linking to the highest fulfilling object only; diagram of the creation and linking; editorial corrections (one place of creation, example of an Agreement Requirement). |
+| Version | Author                      | Note                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| ------- | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.0     | Petr Bureš, Benjamin Witsch | Revised, connection to Specifications, moved from other guidelines here.                                                                                                                                                                                                                                                                                                                                                                                                      |
+| 1.1     | Petr Bureš, Claude          | After the 2.2.0 model update: single location Supplements\\Requirements, Unresolved package, naming check, RequirementLevel, multi-object fulfilment. Requirement level rule confirmed. Approved on 20 October 2026.                                                                                                                                                                                                                                                          |
+| 1.2     | Petr Bureš, Claude          | Draft aligned with the FRAME Meta Model 5.3 (Specification «defines» Requirement, Module «contains» Function): naming with prefixes S and R and package Technical and Recommended Requirements; level MANDATORY by NAPCORE decision; Function takes over the level of the Requirements of its Module; linking to the highest fulfilling object only; diagram of the creation and linking; editorial corrections (one place of creation, example of an Agreement Requirement). |
 
 # Scope
 
@@ -54,7 +54,7 @@ Requirements:
 
   - Fill in the requirement from the Specification and
 
-  - Link it to the **Specification** using the **Abstraction** association
+  - Link it to the **Specification** using the Association «defines» (Specification → Requirement, FRAME Meta Model 5.3; the model keeps the **Abstraction** until version 2.3.0)
 
 ## Naming Convention:
 
@@ -100,7 +100,7 @@ The source of a Requirement determines its level and the RequirementLevel of the
 
   - Requirement derived only from optional KPI options, Technical Specifications, Profiles or Recommendations without such a decision: OPTIONAL.
 
-  - A Low Level Function takes over the level of the Requirements linked to it and of those linked to the Module that implements it (Usage from the Module to the Function). A Function reached by no Requirement keeps the default MANDATORY until the team decides otherwise (see Guideline 05).
+  - A Low Level Function takes over the level of the Requirements linked to it and of those linked to the Module that implements it (Module «contains» Function). A Function reached by no Requirement keeps the default MANDATORY until the team decides otherwise (see Guideline 05).
 
 ![](media/03%20NRA%20Requirements%20guideline%20-%20v1.2%20draft/image2.png) ![](media/03%20NRA%20Requirements%20guideline%20-%20v1.2%20draft/image4.png)
 

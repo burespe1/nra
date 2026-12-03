@@ -6,12 +6,12 @@
 
 **Status:** approved on 20 October 2026 (version 1.0); draft 1.1 of 3 December 2026
 
-|         |                               |                                                                                                                                                                                                                                                                 |
-| ------- | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Version | Author                        | Note                                                                                                                                                                                                                                                            |
-| 0.1     | Claude (draft for Petr Bureš) | First proposal, based on the fixes made in the 2.1.0 and 2.2.0 releases.                                                                                                                                                                                        |
-| 1.0     | Petr Bureš                    | Approved on 20 October 2026; kept as a separate guideline, not merged into Guideline 06.                                                                                                                                                                        |
-| 1.1     | Petr Bureš, Claude            | Draft: map of the guidelines and traceability metamodel; naming of Requirements with S and R; connectors of the Physical and Communication View, «adheres to» and «carries»; checks of the introductory sentences (Guideline 05 v1.1); heading styles repaired. |
+|         |                               |                                                                                                                                                                                                                                                                                                                    |
+| ------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Version | Author                        | Note                                                                                                                                                                                                                                                                                                               |
+| 0.1     | Claude (draft for Petr Bureš) | First proposal, based on the fixes made in the 2.1.0 and 2.2.0 releases.                                                                                                                                                                                                                                           |
+| 1.0     | Petr Bureš                    | Approved on 20 October 2026; kept as a separate guideline, not merged into Guideline 06.                                                                                                                                                                                                                           |
+| 1.1     | Petr Bureš, Claude            | Draft: connectors aligned with the FRAME Meta Model 5.3 (IN/OUT labels under review); map of the guidelines and traceability metamodel; naming of Requirements with S and R; connectors of the Physical and Communication View; checks of the introductory sentences (Guideline 05 v1.1); heading styles repaired. |
 
 # 1 Scope
 
@@ -61,37 +61,37 @@ Keywords are written in title case, matching the FRAME stereotype names (harmoni
 
 # 5 Connectors
 
-Direction and stereotype follow these conventions (source → target):
+Direction and stereotype follow the FRAME Meta Model 5.3 (source → target); the labels IN and OUT of data flows are under review:
 
   - **Function → data flow**: Information flow labelled OUT; **data flow → function**: labelled IN. The label always matches the arrow.
 
-  - **Low level function → high level function**: Aggregation «componentof» (part → whole).
+  - **Low level function → high level function, low level data flow → high level data flow**: Aggregation «component of» (part → whole).
 
-  - **User Need → function**: Association «Servedby».
+  - **User Need →** **Low Level Function**: Association «served by»; User Need → User Need Topic: «belongs to».
 
-  - **Role → Actor**: «defines»; **Agreement → Role**: «adheres to».
+  - Actor → Role: «performs»; **Role →** **Agreement**: «adheres to»; **Agreement → Role**: «accepted by».
 
   - **Requirement → NRA object**: «fulfilled by»; one Requirement may have several targets (see Guideline 03).
 
-  - **Specification → Requirement**: Abstraction (or Usage); **Specification → global issue**: Association.
+  - **Specification → Requirement**: Association «defines» (the model keeps the Abstraction until it is converted in version 2.3.0); **Specification → global issue**: Association.
 
   - **Between Specifications**: Realization (regulation → directive), Usage (standard → regulation, profile → standard), Substitution (new → repealed).
 
   - Functional Data Flow → Physical Data Flow: Association «served by»; Physical Data Flow → Interface: Association «use».
 
-  - Module → Subsystem: Association «hosted by»; Module → Low Level Function and Module → Data Store: Usage (the Module implements the Function, uses the Data Store).
+  - Module → Subsystem: Association «hosted by»; Module → Low Level Function, Data Store and Physical Data Flow: Association «contains».
 
-  - Module → Physical Data Flow → Module, Terminator → Physical Data Flow: Usage (source → flow → target).
+  - Subsystem or Terminator → Physical Data Flow: Association «use».
 
-  - Physical Data Flow → Information Object: Association «carries» (see Guideline 08).
+  - Physical Data Flow → Information Object: «contains»; Interface → Information Object: «use»; Information Object → Data Store: «stored in» (see Guideline 08).
 
-  - Interface or Information Object → Technical Specification or Recommendation: Association «adheres to» – informative, not a Requirement (see Guideline 01).
+  - ITS Service, Subsystem, Module, Interface, Low Level Function or Information Object → Technical Specification or Recommendation: «adheres to» – informative, not a Requirement (see Guideline 01); Specification → Agreement: «defines»; Agreement → Specification: «use».
 
   - Unresolved Requirement → global issue: Association.
 
-  - Actor → Stakeholder: Abstraction «is Type of»; the connectors of the Motivation Layer are listed in Guideline 08.
+  - Actor → Stakeholder and sub-terminator → terminator: Abstraction «is Type of»; the connectors of the Motivation Layer are listed in Guideline 08.
 
-Duplicate connectors between the same two elements are not allowed; an inverted IN/OUT label or a reversed «componentof» is an error.
+Duplicate connectors between the same two elements are not allowed; an inverted IN/OUT label or a reversed «component of» is an error.
 
 ![](media/07%20NRA%20Modelling%20conventions%20guideline%20-%20v1.1%20draft/gimg2.png)
 
@@ -119,6 +119,6 @@ Duplicate connectors between the same two elements are not allowed; an inverted 
 
 tools/check.py runs on every pull request and can be run locally (python tools/check.py model/NRA.qea). Errors block the merge; warnings are reviewed.
 
-  - **Errors**: model document referring to a deleted package; missing Keywords in published packages; missing revised; dangling connectors; IN/OUT label against the arrow; «componentof» whole → part; wrong User Need link; Requirement name pattern; published Requirement without «fulfilled by»; unresolved Requirement without an issue; introductory sentences of a function that do not match its RequirementLevel (Guideline 05).
+  - **Errors**: model document referring to a deleted package; missing Keywords in published packages; missing revised; dangling connectors; IN/OUT label against the arrow; «component of» whole → part; wrong User Need link; Requirement name pattern; published Requirement without «fulfilled by»; unresolved Requirement without an issue; introductory sentences of a function that do not match its RequirementLevel (Guideline 05).
 
   - **Warnings**: missing package Alias; package Version other than the default; Requirement without source Specification; Specification yielding nothing; function without RequirementLevel; old keyword OPTIONAL in a function description; duplicate names; incomplete elements (function without IN/OUT data flows or parent function, role without actor, agreement without two parties); open maintenance items (tasks and issues from reviews); elements still Proposed after the first approved release.

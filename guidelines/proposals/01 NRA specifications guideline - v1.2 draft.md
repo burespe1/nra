@@ -4,11 +4,11 @@
 
 **Audience:** NRA maintenance team.
 
-| Version | Author             | Note                                                                                                                                                                                                                                                                                                |
-| ------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1.0     | Petr Bureš         | Revised, simplified structure of the Specification, added requirements connection.                                                                                                                                                                                                                  |
-| 1.1     | Petr Bureš, Claude | After the 2.1.0/2.2.0 model update: Keywords per type, sourceVersion, global issue link, deprecation aligned with model versioning (Guideline 06). Open questions resolved: Technical Specifications and Recommendations are linked via Requirements. Approved on 20 October 2026.                  |
-| 1.2     | Petr Bureš, Claude | Draft: informative link Interface / Information Object → Specification «adheres to»; folder names as in the model; prefix S = Technical Specification; hand sketch in the annex replaced by the traceability metamodel; editorial corrections (guideline numbers, example of a technical standard). |
+| Version | Author             | Note                                                                                                                                                                                                                                                                                                                                                                         |
+| ------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.0     | Petr Bureš         | Revised, simplified structure of the Specification, added requirements connection.                                                                                                                                                                                                                                                                                           |
+| 1.1     | Petr Bureš, Claude | After the 2.1.0/2.2.0 model update: Keywords per type, sourceVersion, global issue link, deprecation aligned with model versioning (Guideline 06). Open questions resolved: Technical Specifications and Recommendations are linked via Requirements. Approved on 20 October 2026.                                                                                           |
+| 1.2     | Petr Bureš, Claude | Draft aligned with the FRAME Meta Model 5.3: Specification «defines» Requirement; informative link «adheres to» from architecture elements to Specifications; folder names as in the model; prefix S = Technical Specification; hand sketch in the annex replaced by the traceability metamodel; editorial corrections (guideline numbers, example of a technical standard). |
 
 # Scope
 
@@ -35,6 +35,8 @@ Specifications are modelled to represent formal, external documents (legal acts,
   - A single Specification may yield multiple Requirements
 
   - Some Specifications may yield no Requirements if not applicable to the architecture
+
+  - A Specification is linked to its Requirements with the Association «defines» (Specification → Requirement, FRAME Meta Model 5.3); the model keeps the Abstraction until it is converted in version 2.3.0.
 
 # Specification Folder Structure
 
@@ -136,7 +138,7 @@ Specifications are arranged in this hierarchy (when applicable):
 
 \> Direct connections to NRA architecture objects are *not* used—those are managed via Requirements (see Guideline 03)
 
-Technical Specifications and Recommendations follow the same Specification → Requirement → NRA Object rule. An Interface or an Information Object may refer to the Technical Specification or Recommendation it follows with an informative Association «adheres to» (Interface or Information Object → Specification, see Guidelines 04, 07 and 08); such a link is printed with the Interface but creates no obligation and is not a Requirement.
+Technical Specifications and Recommendations follow the same Specification → Requirement → NRA Object rule. An ITS Service, Subsystem, Module, Interface, Low Level Function or Information Object may refer to the Technical Specification or Recommendation it follows with an informative Association «adheres to» (element → Specification, FRAME Meta Model 5.3; see Guidelines 04, 07 and 08); such a link creates no obligation and is not a Requirement.
 
 # Working with Requirements 
 
