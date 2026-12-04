@@ -137,7 +137,7 @@ This is critical parameter that together with message size defines initial bandw
 
   - **Examples**: for data type “request” = light weight, e.g. 0,1 s for the reaction to a query
 
-  - Typical transfer times: request, acknowledgement or “not modified” answer 0.1 s; metadata page 2 s; metadata harvesting 10 s; snapshots of dynamic and status data 3 s – a consumer polling every 30 s needs a changed snapshot at once; static and semi-static data and uploads 60 s for 1.5 GB compressed / 10 GB uncompressed – users have problems with downloads that take too long; 60 s corresponds to 200 Mbit/s per transfer, which a common business connection and a NAP server with a 1 Gbit/s link can provide. Large uploads are acknowledged within the response time and processed asynchronously. Where the NAP retrieves data from the endpoint of a content provider in the background (pull), the times are requirements on that endpoint and a condition of its connection; static and semi-static data checked daily may then have a longer transfer time (e.g. 600 s).
+  - Typical transfer times: request, acknowledgement or “not modified” answer 0.1 s; metadata page 2 s; metadata harvesting 10 s; snapshots of dynamic and status data 3 s – a consumer polling every 30 s needs a changed snapshot at once; static and semi-static data and uploads 60 s for 1.5 GB compressed / 10 GB uncompressed – users have problems with downloads that take too long; 60 s corresponds to 25 MB/s per transfer, which a common business connection and a NAP server with a 1 Gbit/s link can provide. Large uploads are acknowledged within the response time and processed asynchronously. Where the NAP retrieves data from the endpoint of a content provider in the background (pull), the times are requirements on that endpoint and a condition of its connection; static and semi-static data checked daily may then have a longer transfer time (e.g. 600 s).
 
   - The timeliness of the data – from an event to its availability at the NAP – is a quality requirement of the data (Requirements, KPIs), not a parameter of the Interface.
 
@@ -203,9 +203,9 @@ For the interface the overall values must be assessed.
 
   - Minimum inter-message gap = smallest (message interval / concurrency factor) of the functional data flows; for requests on demand the typical interval is used, and where the response is resolved by a person (registration, support) the gap is not relevant
 
-  - Minimum data rate for link = largest (maximum size / maximum transfer time × concurrency factor) of the functional data flows, given in Mbit/s (1 MB = 10^6 bytes, 1 MB/s = 8 Mbit/s)
+  - Minimum data rate for link = largest (maximum size / maximum transfer time × concurrency factor) of the functional data flows, given in MB/s (1 MB = 10^6 bytes)
 
-Example (Machine Data Access): max(1.5 GB / 60 s × 2; 3 MB / 3 s × 5; 2 MB / 3 s × 5) = max(400; 40; 26.7) = 400 Mbit/s (static and semi-static data 1.5 GB compressed); inter-message gap 30 s / 5 = 6 s (snapshots polled every 30 s).
+Example (Machine Data Access): max(1.5 GB / 60 s × 2; 3 MB / 3 s × 5; 2 MB / 3 s × 5) = max(50; 5; 3.3) = 50 MB/s (static and semi-static data 1.5 GB compressed); inter-message gap 30 s / 5 = 6 s (snapshots polled every 30 s).
 
 ## Communications Requirements example
 
