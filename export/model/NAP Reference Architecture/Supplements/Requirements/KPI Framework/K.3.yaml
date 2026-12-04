@@ -13,7 +13,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide at least free-text search to find a datasets (e.g. considering text in title, description or in other metadata elements).
@@ -30,7 +29,6 @@ elements:
     version: "1.0"
     order: 1
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall support at least 2 of these search filtering options:
@@ -58,10 +56,9 @@ elements:
     version: "1.0"
     order: 2
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
-      The platform shall provide of machine-readable metadata as Linked Data compliant to mobilityDCAT-AP
+      The platform shall provide machine-readable metadata as Linked Data compliant with mobilityDCAT-AP.
       
       Source: KPI 3.3 Provision of machine – readable metadata
     links:

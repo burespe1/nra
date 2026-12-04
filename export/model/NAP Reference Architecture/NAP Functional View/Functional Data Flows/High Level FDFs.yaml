@@ -58,6 +58,6 @@ elements:
     tags:
       "revised": "2025-07-04"
     note: |
-      It contains outputs to the NAP Actors that have been created from data objects provided by functionality in the Manage Traffic Functional Area and includes either confirmation of acceptance of inputs, or the Internet addresses from which access to data objects provided by ITS Services can be obtained.
+      It contains outputs to the NAP Actors that have been created from data objects provided by the functions of the National Access Point and includes either confirmation of acceptance of inputs, or the Internet addresses from which access to data objects provided by ITS Services can be obtained.
     links:
       - "Aggregation «Componentof» → To NAP Actors"  # {42AF7F23-3FE0-4294-9137-97CC3BC4A784} → {ADFABE98-0117-47ee-946B-6FFF3043F214}

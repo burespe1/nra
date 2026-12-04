@@ -13,7 +13,6 @@ elements:
     version: "1.0"
     order: 0
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall be full compliance/adopted with the MobilityDCAT-AP specification
@@ -30,7 +29,6 @@ elements:
     version: "1.0"
     order: 1
     tags:
-      "Requirement Category": ""
       "revised": "2025-07-04"
     note: |
       The platform shall provide harvesting interface or protocols for exporting/querying metadata (e.g., RESTful API, CSW, CKAN), allowing other portals to retrieve metadata.
