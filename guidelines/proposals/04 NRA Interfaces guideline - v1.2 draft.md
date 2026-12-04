@@ -121,7 +121,7 @@ In this part we examine all identified “data items” within the functional da
 
   - **Examples**: for data type “request” = this is light-weight data object, with no data content, therefore it shall be small, usually carrying credentials = 1 kB
 
-  - Data are described by category, each in its own row of the table: static data change about every 3 months (e.g. road network), semi-static data about once a week (e.g. long-term road works, traffic measures) and have a size similar to static data, dynamic and status data are provided as snapshots updated on every change or periodically (typically every 5 minutes), e.g. traffic events in DATEX II (dynamic data) or floating car data (FCD) for about 64,000 sections (status data).
+  - Data are described by category, each in its own row of the table: static data change about every 3 months (e.g. road network), semi-static data about once a week (e.g. long-term road works, traffic measures) and have a size similar to static data, dynamic and status data are provided as snapshots updated on every change or periodically (typically every 5 minutes), e.g. traffic events in DATEX II (dynamic data) or, for status data, from parking sensors in a small area (about 200 kB per 5 minutes) to floating car data (FCD) for about 64,000 sections.
 
   - Where compression is mandatory, the size of data is given as a pair compressed / uncompressed (e.g. snapshot of traffic events 3 MB / 52 MB, snapshot of FCD for about 64,000 sections 2 MB / 61 MB, national road network 285 MB / 1,900 MB); traffic and network data compress well, typically 1:7 to 1:30. Sizes of requests, responses and other messages without a second value are uncompressed.
 
